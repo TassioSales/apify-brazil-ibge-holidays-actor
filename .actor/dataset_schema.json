@@ -1,0 +1,30 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Brazil IBGE & Holidays Overview",
+      "transformation": {
+        "fields": [
+          "record_type",
+          "code_or_date",
+          "name",
+          "uf",
+          "region_or_type",
+          "source_url"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "record_type": { "label": "Record Type", "format": "text" },
+          "code_or_date": { "label": "IBGE Code / Date", "format": "text" },
+          "name": { "label": "Name / Holiday", "format": "text" },
+          "uf": { "label": "UF / Year", "format": "text" },
+          "region_or_type": { "label": "Region / Scope", "format": "text" },
+          "source_url": { "label": "API Source", "format": "link" }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "title": "Brazil IBGE Localidades & Holidays Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "includeStates": {
+      "title": "Include All 27 Brazilian States (UFs)",
+      "type": "boolean",
+      "description": "When enabled, fetches all 27 Brazilian states with official IBGE IDs and macro-regions.",
+      "editor": "checkbox",
+      "default": true
+    },
+    "municipalityStates": {
+      "title": "Municipality UF Codes",
+      "type": "array",
+      "description": "List of UF codes (e.g. DF, SP, RJ) or ['ALL'] to fetch official IBGE municipalities.",
+      "editor": "stringList",
+      "default": ["DF", "SP"]
+    },
+    "holidayYears": {
+      "title": "National Holiday Years",
+      "type": "array",
+      "description": "Years (e.g. '2026', '2027') to retrieve official Brazilian national holidays.",
+      "editor": "stringList",
+      "default": ["2026", "2027"]
+    }
+  }
+}

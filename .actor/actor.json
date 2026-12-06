@@ -1,0 +1,17 @@
+{
+  "actorSpecification": 1,
+  "name": "brazil-ibge-holidays-scraper",
+  "title": "Brazil IBGE States, Municipalities & National Holidays Scraper",
+  "description": "Extract official Brazilian states (27 UFs), IBGE municipality codes, and official national holidays calendar via IBGE Localidades & BrasilAPI — zero proxies or API keys.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}
